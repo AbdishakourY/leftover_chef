@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Leftover Chef 👨‍🍳</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>👨‍🍳 The Leftover Chef</h1>
+        <p>Tell me what's in your fridge (comma separated).</p>
+        
+        <div class="search-box">
+            <input type="text" id="ingredients-input" placeholder="e.g. eggs, spinach, bread">
+            <button onclick="getRecipes()">Find Recipes</button>
+        </div>
+
+        <div id="recipes-grid" class="grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
